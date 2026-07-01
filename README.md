@@ -1,5 +1,5 @@
 # NFC-Toolkit-PN532
-ESP32 + PN532 NFC setup.Think of it as a mini NFC/RFID toolkit you can build.
+ESP32+PN532 and ESP8266+PN532 NFC setup.Think of it as a mini NFC/RFID toolkit you can build.
 
 ##  What is PN532?
 - **PN532** is an NFC controller chip made by NXP.  
